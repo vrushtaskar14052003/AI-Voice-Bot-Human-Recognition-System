@@ -1,0 +1,7 @@
+{
+  "name": " AI Voice Assistant",
+  "description": "A web-based AI voice assistant that can hold a conversation, remember the user's name, and extract text from images using the Gemini API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
